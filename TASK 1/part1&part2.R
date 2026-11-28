@@ -1,0 +1,36 @@
+print('data science')
+cat("data science")
+a<-5
+a
+d=5
+d
+56->t
+t
+x<-y<-z<-6
+x
+y
+z
+1+3
+5-2
+4*4
+15/3
+15%/%4
+15%/%6
+abs(4-9)
+sqrt(16)
+3^4
+exp(2)
+pi
+2*pi+2
+log(12)
+log2(12)
+log(2,12)
+log(12,2)
+cat(90)
+sin(45)
+cos(90)
+tan(90)
+factorial(5)
+min(34,32,24,3,56,78,90)
+max(12,3,4,78,65,2)
+sum(2,3,5)

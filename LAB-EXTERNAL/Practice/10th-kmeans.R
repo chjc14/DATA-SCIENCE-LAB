@@ -1,0 +1,9 @@
+#install.packages("cluster")
+library(cluster)
+ df<-iris
+ head(df)
+ model<-kmeans(df[,1:4],centers=4)
+ print(model)
+ model$size
+ table(model$cluster,df$Species)
+ clusplot(df[,1:4],model$cluster,color=TRUE,shade=TRUE)

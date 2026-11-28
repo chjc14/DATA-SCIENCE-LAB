@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<students>
+  <student>
+    <Name>Jishnu</Name>
+    <Marks>85</Marks>
+    <Age>20</Age>
+  </student>
+
+  <student>
+    <Name>Rahul</Name>
+    <Marks>78</Marks>
+    <Age>21</Age>
+  </student>
+
+  <student>
+    <Name>Anu</Name>
+    <Marks>92</Marks>
+    <Age>20</Age>
+  </student>
+
+  <student>
+    <Name>Kiran</Name>
+    <Marks>67</Marks>
+    <Age>22</Age>
+  </student>
+
+  <student>
+    <Name>Ravi</Name>
+    <Marks>88</Marks>
+    <Age>21</Age>
+  </student>
+</students>
